@@ -357,6 +357,154 @@
 </section>
 
 
+<!-- ========== SPEAKERS SECTION ========== -->
+
+<section class="speakers-section" id="speakers">
+
+    <div class="container">
+
+        <!-- Section heading -->
+        <div class="section-heading text-center">
+
+            <span class="section-label">
+                OUR SPEAKERS
+            </span>
+
+            <h2>
+                Meet Our <span>Speakers</span>
+            </h2>
+
+            <p>
+                Learn from distinguished researchers, academics
+                and industry experts sharing their knowledge
+                and latest discoveries.
+            </p>
+
+        </div>
+
+
+        <!-- Speakers grid -->
+        <div class="row g-4">
+
+            <!-- Speaker 1 -->
+            <div class="col-md-6 col-lg-4">
+
+                <div class="speaker-card">
+
+                    <div class="speaker-image-wrapper">
+                        <img src="assets\images\0b4d51f9d4738f21dfe46a3b73af9a50.jpg"
+                             alt="Speaker portrait"
+                             class="speaker-image">
+                    </div>
+
+                    <div class="speaker-info">
+
+                        <span class="speaker-role">
+                            KEYNOTE SPEAKER
+                        </span>
+
+                        <h3>Dr. Sarah Johnson</h3>
+
+                        <p class="speaker-position">
+                            Professor of Computer Science
+                        </p>
+
+                        <p class="speaker-institution">
+                            University of Technology
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Speaker 2 -->
+            <div class="col-md-6 col-lg-4">
+
+                <div class="speaker-card">
+
+                    <div class="speaker-image-wrapper">
+                        <img src="assets\images\c0a13082ad5222e686aa647f1bfb5f2c.jpg"
+                             alt="Speaker portrait"
+                             class="speaker-image">
+                    </div>
+
+                    <div class="speaker-info">
+
+                        <span class="speaker-role">
+                            INVITED SPEAKER
+                        </span>
+
+                        <h3>Dr. Michael Anderson</h3>
+
+                        <p class="speaker-position">
+                            Research Scientist
+                        </p>
+
+                        <p class="speaker-institution">
+                            International Research Center
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Speaker 3 -->
+            <div class="col-md-6 col-lg-4">
+
+                <div class="speaker-card">
+
+                    <div class="speaker-image-wrapper">
+                        <img src="assets\images\9e7d1c70423e71ff7a48a86a8352c103.jpg"
+                             alt="Speaker portrait"
+                             class="speaker-image">
+                    </div>
+
+                    <div class="speaker-info">
+
+                        <span class="speaker-role">
+                            GUEST SPEAKER
+                        </span>
+
+                        <h3>Prof. Emily Carter</h3>
+
+                        <p class="speaker-position">
+                            Senior Researcher
+                        </p>
+
+                        <p class="speaker-institution">
+                            Global Science Institute
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- View all speakers -->
+        <div class="text-center speakers-button">
+
+            <a href="#" class="btn btn-outline-primary">
+                View All Speakers
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
     <!-- Bootstrap JavaScript -->
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 

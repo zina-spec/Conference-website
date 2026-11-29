@@ -567,3 +567,110 @@ body {
 
 }
 
+
+/* =================================
+   SPEAKERS SECTION
+================================= */
+
+.speakers-section {
+    padding: 100px 0;
+    background-color: var(--blue-light);
+}
+
+
+/* Speaker cards */
+
+.speaker-card {
+    height: 100%;
+    overflow: hidden;
+    background-color: var(--white);
+    border-radius: 15px;
+    border: 1px solid rgba(23, 105, 170, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.speaker-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(7, 27, 51, 0.10);
+}
+
+
+/* Speaker images */
+
+.speaker-image-wrapper {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+}
+
+.speaker-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+
+/* Speaker information */
+
+.speaker-info {
+    padding: 25px;
+    text-align: center;
+}
+
+.speaker-role {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: var(--blue-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.speaker-info h3 {
+    color: var(--navy);
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.speaker-position {
+    color: var(--text-main);
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.speaker-institution {
+    color: var(--blue-primary);
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+
+/* View all button */
+
+.speakers-button {
+    margin-top: 45px;
+}
+
+
+/* Responsive design */
+
+@media (max-width: 576px) {
+
+    .speakers-section {
+        padding: 55px 0;
+    }
+
+    .speaker-image-wrapper {
+        height: 260px;
+    }
+
+    .speaker-info {
+        padding: 22px;
+    }
+
+}
+

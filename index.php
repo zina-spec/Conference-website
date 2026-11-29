@@ -182,6 +182,181 @@
     </section>
 
 
+
+<!-- ========== ABOUT SECTION ========== -->
+
+<section class="about-section" id="about">
+
+    <div class="container">
+
+        <!-- Section heading -->
+        <div class="section-heading text-center">
+
+            <span class="section-label">
+                ABOUT THE CONFERENCE
+            </span>
+
+            <h2>
+                Connecting Minds,
+                <span>Advancing Knowledge</span>
+            </h2>
+
+            <p>
+                A platform for researchers, academics and innovators
+                to share knowledge, exchange ideas and explore
+                emerging scientific discoveries.
+            </p>
+
+        </div>
+
+
+        <!-- About content -->
+        <div class="row align-items-center about-content">
+
+            <!-- About image -->
+            <div class="col-lg-6">
+
+                <div class="about-image-wrapper">
+
+                    <img src="assets\images\99dc14460fbd3745120011c603b67c1c.jpg"
+                         alt="Researchers collaborating at a scientific conference"
+                         class="about-image">
+
+                    <div class="about-image-tag">
+                        Research. Innovation. Collaboration.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- About text -->
+            <div class="col-lg-6 about-text">
+
+                <span class="about-subtitle">
+                    OUR VISION
+                </span>
+
+                <h3>
+                    Where Science Meets Innovation
+                </h3>
+
+                <p>
+                    The conference brings together members of the
+                    scientific and academic communities to create
+                    opportunities for learning, collaboration and
+                    the exchange of innovative ideas.
+                </p>
+
+                <p>
+                    Through keynote presentations, scientific
+                    discussions and research sessions, participants
+                    can discover new perspectives and explore
+                    developments across different fields.
+                </p>
+
+                <a href="#program" class="about-link">
+                    Discover the program &rarr;
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Conference objectives -->
+        <div class="objectives-section">
+
+            <div class="objectives-heading text-center">
+
+                <span class="section-label">
+                    WHY ATTEND?
+                </span>
+
+                <h3>
+                    What Makes This Conference Special?
+                </h3>
+
+            </div>
+
+
+            <div class="row g-4">
+
+                <!-- Objective 1 -->
+                <div class="col-md-4">
+
+                    <div class="objective-card">
+
+                        <div class="objective-number">
+                            01
+                        </div>
+
+                        <h4>Share Knowledge</h4>
+
+                        <p>
+                            Discover scientific research, exchange
+                            expertise and learn from different
+                            academic perspectives.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Objective 2 -->
+                <div class="col-md-4">
+
+                    <div class="objective-card">
+
+                        <div class="objective-number">
+                            02
+                        </div>
+
+                        <h4>Inspire Innovation</h4>
+
+                        <p>
+                            Explore emerging technologies, new ideas
+                            and innovative approaches to scientific
+                            challenges.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Objective 3 -->
+                <div class="col-md-4">
+
+                    <div class="objective-card">
+
+                        <div class="objective-number">
+                            03
+                        </div>
+
+                        <h4>Build Connections</h4>
+
+                        <p>
+                            Connect with researchers, students and
+                            professionals who share a passion for
+                            scientific progress.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
     <!-- Bootstrap JavaScript -->
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
 

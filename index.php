@@ -1099,6 +1099,368 @@
 
 
 
+<!-- ========== PHOTO GALLERY SECTION ========== -->
+
+<section class="gallery-section" id="gallery">
+
+    <div class="container">
+
+        <!-- Section heading -->
+        <div class="section-heading text-center">
+
+            <span class="section-label">
+                MOMENTS & MEMORIES
+            </span>
+
+            <h2>
+                Conference <span>Gallery</span>
+            </h2>
+
+            <p>
+                Explore moments from scientific presentations,
+                inspiring discussions and meaningful connections.
+            </p>
+
+        </div>
+
+
+        <!-- Gallery grid -->
+        <div class="row g-3 gallery-grid">
+
+            <!-- Image 1 - Large -->
+            <div class="col-md-6">
+
+                <div class="gallery-item gallery-large">
+
+                    <img src="assets\images\c373ac2048cde42e6456fb29fa9255b2.jpg"
+                         alt="Researchers attending a scientific conference">
+
+                    <div class="gallery-overlay">
+                        <span>Conference Sessions</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Image 2 -->
+            <div class="col-md-6">
+
+                <div class="row g-3">
+
+                    <div class="col-12">
+
+                        <div class="gallery-item gallery-medium">
+
+                            <img src="assets\images\f3c85a0bca81d87f25a9fcfe7d5171e2.jpg"
+                                 alt="Speaker presenting scientific research">
+
+                            <div class="gallery-overlay">
+                                <span>Keynote Presentations</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Image 3 and 4 -->
+                    <div class="col-6">
+
+                        <div class="gallery-item gallery-small">
+
+                            <img src="assets\images\253bdc2cda951f6f951322f28746b894.jpg"
+                                 alt="Researchers discussing their work">
+
+                            <div class="gallery-overlay">
+                                <span>Networking</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-6">
+
+                        <div class="gallery-item gallery-small">
+
+                            <img src="assets\images\c40307531c48848d2a03035e22e7d31c.jpg"
+                                 alt="Scientific exhibition">
+
+                            <div class="gallery-overlay">
+                                <span>Exhibition</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Image 5 -->
+            <div class="col-md-6">
+
+                <div class="gallery-item gallery-bottom">
+
+                    <img src="assets\images\29d33268576bcd41e70bfb90e9d93556.jpg"
+                         alt="Conference participants">
+
+                    <div class="gallery-overlay">
+                        <span>Participants</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Image 6 -->
+            <div class="col-md-6">
+
+                <div class="gallery-item gallery-bottom">
+
+                    <img src="assets\images\6a554446bc1700eec1550974596a1beb.jpg"
+                         alt="Academic research presentation">
+
+                    <div class="gallery-overlay">
+                        <span>Research & Innovation</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- View more button -->
+        <div class="text-center gallery-footer">
+
+            <a href="#" class="btn btn-outline-primary">
+                View More Photos
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="section-heading text-center">
+            <span class="section-label">GET IN TOUCH</span>
+            <h2>Contact Us</h2>
+            <p>
+                Have a question about the conference?
+                We'd be happy to hear from you.
+            </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+
+            <!-- Contact Information -->
+            <div class="col-lg-5">
+                <div class="contact-info">
+                    <h3>Let's Start a Conversation</h3>
+
+                    <p class="contact-description">
+                        Whether you have questions about registration,
+                        participation, or the conference program,
+                        feel free to contact our team.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span class="contact-icon">✉</span>
+                        <div>
+                            <h5>Email</h5>
+                            <p>info@sciconnect.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span class="contact-icon">☎</span>
+                        <div>
+                            <h5>Phone</h5>
+                            <p>+213 XXX XX XX XX</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span class="contact-icon">⌖</span>
+                        <div>
+                            <h5>Location</h5>
+                            <p>University Campus, City, Country</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <h5>Follow Us</h5>
+                        <a href="#" aria-label="Facebook">Facebook</a>
+                        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                        <a href="#" aria-label="Instagram">Instagram</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="col-lg-7">
+                <div class="contact-form-wrapper">
+                    <h3>Send Us a Message</h3>
+                    <p>Fill in the form below and we'll get back to you.</p>
+
+                    <form id="contactForm">
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label for="contactName" class="form-label">
+                                    Full Name
+                                </label>
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="contactName"
+                                    placeholder="Your name"
+                                    required
+                                >
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="contactEmail" class="form-label">
+                                    Email Address
+                                </label>
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="contactEmail"
+                                    placeholder="your@email.com"
+                                    required
+                                >
+                            </div>
+
+                            <div class="col-12">
+                                <label for="contactSubject" class="form-label">
+                                    Subject
+                                </label>
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="contactSubject"
+                                    placeholder="What is your message about?"
+                                    required
+                                >
+                            </div>
+
+                            <div class="col-12">
+                                <label for="contactMessage" class="form-label">
+                                    Your Message
+                                </label>
+                                <textarea
+                                    class="form-control"
+                                    id="contactMessage"
+                                    rows="5"
+                                    placeholder="Write your message here..."
+                                    required
+                                ></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary-custom">
+                                    Send Message
+                                </button>
+                            </div>
+
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Branding -->
+            <div class="col-lg-4 col-md-6">
+                <a href="#home" class="footer-brand">
+                    SciConnect<span>.</span>
+                </a>
+
+                <p class="footer-description">
+                    Bringing researchers, academics, and innovators
+                    together to share knowledge and shape the future
+                    through science.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-md-6">
+                <h5>Quick Links</h5>
+
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#program">Program</a></li>
+                    <li><a href="#speakers">Speakers</a></li>
+                </ul>
+            </div>
+
+            <!-- Explore -->
+            <div class="col-lg-2 col-md-6">
+                <h5>Explore</h5>
+
+                <ul class="footer-links">
+                    <li><a href="#venue">Venue</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter placeholder -->
+            <div class="col-lg-4 col-md-6">
+                <h5>Stay Connected</h5>
+
+                <p class="footer-description">
+                    Follow our updates and stay informed about
+                    conference announcements.
+                </p>
+
+                <a href="#contact" class="footer-contact-link">
+                    Get in Touch →
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © <?php echo date("Y"); ?> SciConnect.
+                All rights reserved.
+            </p>
+
+            <a href="#home">Back to Top ↑</a>
+        </div>
+
+    </div>
+</footer>
+
+
+
 
 
     <!-- Bootstrap JavaScript -->

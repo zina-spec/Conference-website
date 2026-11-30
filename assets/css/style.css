@@ -133,16 +133,37 @@ body {
 ================================= */
 
 .hero-section {
-    background-color: var(--blue-light);
-    padding: 85px 0;
+    position: relative;
     min-height: 650px;
     display: flex;
     align-items: center;
+    padding: 100px 0;
     overflow: hidden;
+
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 51, 0.25),
+            rgba(7, 27, 51, 0.25)
+        ),
+        url("../images/pexels-jibarofoto-15325468.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
+
 .hero-content {
-    padding-right: 40px;
+    position: relative;
+    z-index: 1;
+
+    padding: 30px;
+    border-radius: 15px;
+
+    background: rgba(7, 27, 51, 0.12);
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(3px);
 }
 
 .hero-label {
@@ -157,20 +178,16 @@ body {
     margin-bottom: 22px;
 }
 
-.hero-content h1 {
-    color: var(--navy);
-    font-size: 49px;
-    font-weight: 800;
-    line-height: 1.2;
-    margin-bottom: 22px;
+.hero-content h1{
+    color: #fdfdfd;
 }
-
 .hero-content h1 span {
-    color: var(--blue-primary);
+    color: #1581da;
 }
 
 .hero-description {
     font-size: 16px;
+    color: #fff3e4;
     line-height: 1.8;
     max-width: 510px;
     margin-bottom: 25px;
@@ -187,7 +204,7 @@ body {
     display: flex;
     align-items: center;
     gap: 12px;
-    color: var(--blue-dark);
+    color: #c3dadd;
     font-size: 14px;
     font-weight: 600;
 }
@@ -199,9 +216,24 @@ body {
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    align-items: center;
+    gap: 16px;
 }
 
+.hero-buttons .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 64px;
+    min-width: 200px;
+    padding: 0 28px;
+
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+    box-sizing: border-box;
+}
 .hero-note {
     color: var(--blue-primary);
     font-size: 13px;
@@ -209,6 +241,7 @@ body {
     margin-top: 25px;
     letter-spacing: 1px;
 }
+
 
 
 /* =================================
@@ -235,27 +268,6 @@ body {
     display: block;
 }
 
-.image-caption {
-    position: absolute;
-    bottom: 28px;
-    left: 28px;
-    right: 28px;
-    background-color: rgba(7, 27, 51, 0.88);
-    color: var(--white);
-    padding: 15px;
-    border-radius: 10px;
-    font-size: 12px;
-    font-weight: 600;
-}
-
-.caption-dot {
-    display: inline-block;
-    width: 9px;
-    height: 9px;
-    background-color: var(--blue-accent);
-    border-radius: 50%;
-    margin-right: 8px;
-}
 
 
 /* =================================
@@ -275,14 +287,6 @@ body {
 
     .hero-section {
         padding: 65px 0;
-    }
-
-    .hero-content {
-        padding-right: 12px;
-    }
-
-    .hero-content h1 {
-        font-size: 40px;
     }
 
     .hero-image-column {
@@ -322,6 +326,22 @@ body {
         padding: 12px;
     }
 
+}
+@media (max-width: 767px) {
+    .hero-section {
+        min-height: 600px;
+        padding: 80px 0;
+    }
+
+    .hero-section::after {
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+
+        -webkit-mask-image: none;
+        mask-image: none;
+
+        background: rgba(7, 27, 51, 0.55);
+    }
 }
 
 

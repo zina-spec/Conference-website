@@ -159,22 +159,7 @@
 
 
                 <!-- Hero image -->
-                <div class="col-lg-6 hero-image-column">
 
-                    <div class="hero-image-wrapper">
-
-                        <img src="assets\images\pexels-jibarofoto-15325468.jpg"
-                             alt="Scientific research and innovation"
-                             class="hero-image">
-
-                        <div class="image-caption">
-                            <span class="caption-dot"></span>
-                            Advancing Knowledge Through Research
-                        </div>
-
-                    </div>
-
-                </div>
 
             </div>
 

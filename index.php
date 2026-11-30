@@ -81,10 +81,11 @@
                     </li>
 
                     <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-                        <button class="btn btn-register"
+                        <a href="registration.php" class="btn btn-primary-custom">
+                            <button class="btn btn-register"
                                 data-action="register">
                             Register Now
-                        </button>
+                        </button></a>
                     </li>
 
                 </ul>
@@ -138,10 +139,10 @@
                     <!-- Hero buttons -->
                     <div class="hero-buttons">
 
-                        <button class="btn btn-register btn-lg"
+                        <a href="registration.php" class="btn btn-primary-custom"><button class="btn btn-register btn-lg"
                                 data-action="register">
                             Register Now
-                        </button>
+                        </button></a>
 
                         <a href="#program"
                            class="btn btn-outline-custom btn-lg">

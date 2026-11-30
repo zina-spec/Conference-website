@@ -701,6 +701,140 @@
 </section>
 
 
+<!-- ========== VENUE SECTION ========== -->
+
+<section class="venue-section" id="venue">
+
+    <div class="container">
+
+        <!-- Section heading -->
+        <div class="section-heading text-center">
+
+            <span class="section-label">
+                WHERE TO FIND US
+            </span>
+
+            <h2>
+                Conference <span>Venue</span>
+            </h2>
+
+            <p>
+                Join us at our conference venue, designed to
+                bring researchers, academics and professionals
+                together.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4 align-items-stretch">
+
+            <!-- Venue information -->
+            <div class="col-lg-5">
+
+                <div class="venue-info">
+
+                    <span class="venue-label">
+                        EVENT LOCATION
+                    </span>
+
+                    <h3>University Conference Center</h3>
+
+                    <p class="venue-description">
+                        A modern academic environment equipped
+                        to host scientific presentations,
+                        discussions and collaborative sessions.
+                    </p>
+
+
+                    <!-- Address -->
+                    <div class="venue-detail">
+
+                        <div class="venue-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+
+                        <div>
+                            <h4>Address</h4>
+                            <p>
+                                University Campus, City,
+                                Country
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Facilities -->
+                    <div class="venue-detail">
+
+                        <div class="venue-icon">
+                            <i class="bi bi-building"></i>
+                        </div>
+
+                        <div>
+                            <h4>Facilities</h4>
+                            <p>
+                                Conference halls, presentation
+                                rooms and networking spaces.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Accessibility -->
+                    <div class="venue-detail">
+
+                        <div class="venue-icon">
+                            <i class="bi bi-car-front"></i>
+                        </div>
+
+                        <div>
+                            <h4>Accessibility</h4>
+                            <p>
+                                Convenient access for participants
+                                and visitors.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <a href="#" class="btn btn-primary venue-button">
+                        Get Directions
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Map / location area -->
+            <div class="col-lg-7">
+
+                
+            <div class="venue-map-wrapper">
+
+                <img src="assets\images\10f5af5161200d983896a859a546258f.jpg"
+                    alt="Map showing the conference venue location"
+                    class="venue-map-image">
+
+            </div>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
 
     <!-- Bootstrap JavaScript -->
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

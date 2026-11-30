@@ -835,6 +835,271 @@
 
 
 
+<!-- ========== FAQ SECTION ========== -->
+
+<section class="faq-section" id="faq">
+
+    <div class="container">
+
+        <!-- Section heading -->
+        <div class="section-heading text-center">
+
+            <span class="section-label">
+                NEED HELP?
+            </span>
+
+            <h2>
+                Frequently Asked <span>Questions</span>
+            </h2>
+
+            <p>
+                Find answers to common questions about registration,
+                participation and the conference experience.
+            </p>
+
+        </div>
+
+
+        <!-- FAQ Accordion -->
+        <div class="accordion faq-accordion" id="faqAccordion">
+
+
+            <!-- Question 1 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqOne"
+                            aria-expanded="true"
+                            aria-controls="faqOne">
+
+                        How can I register for the conference?
+
+                    </button>
+
+                </h2>
+
+                <div id="faqOne"
+                     class="accordion-collapse collapse show"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        You can register through the registration
+                        form available on our website. Complete
+                        the required information and submit your
+                        application.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Question 2 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqTwo"
+                            aria-expanded="false"
+                            aria-controls="faqTwo">
+
+                        Who can participate in the conference?
+
+                    </button>
+
+                </h2>
+
+                <div id="faqTwo"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        The conference welcomes researchers,
+                        academics, university students,
+                        professionals and anyone interested
+                        in the conference topics.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Question 3 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqThree"
+                            aria-expanded="false"
+                            aria-controls="faqThree">
+
+                        Can I present my research?
+
+                    </button>
+
+                </h2>
+
+                <div id="faqThree"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        Yes. Participants can submit their research
+                        according to the conference submission
+                        guidelines and deadlines.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Question 4 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqFour"
+                            aria-expanded="false"
+                            aria-controls="faqFour">
+
+                        Will participants receive certificates?
+
+                    </button>
+
+                </h2>
+
+                <div id="faqFour"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        Certificate availability and eligibility
+                        details will be communicated by the
+                        conference organizing committee.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Question 5 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqFive"
+                            aria-expanded="false"
+                            aria-controls="faqFive">
+
+                        Is accommodation available for participants?
+
+                    </button>
+
+                </h2>
+
+                <div id="faqFive"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        Information about nearby hotels and
+                        accommodation options will be provided
+                        to participants before the event.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Question 6 -->
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#faqSix"
+                            aria-expanded="false"
+                            aria-controls="faqSix">
+
+                        Where can I find the conference schedule?
+
+                    </button>
+
+                </h2>
+
+                <div id="faqSix"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#faqAccordion">
+
+                    <div class="accordion-body">
+
+                        You can find the conference schedule
+                        in the Program section of this website.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Contact prompt -->
+        <div class="faq-contact text-center">
+
+            <h3>Still have questions?</h3>
+
+            <p>
+                Feel free to contact our organizing team
+                for additional information.
+            </p>
+
+            <a href="#contact" class="btn btn-primary">
+                Contact Us
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
 
     <!-- Bootstrap JavaScript -->
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

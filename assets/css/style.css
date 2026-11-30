@@ -1060,3 +1060,114 @@ body {
 
 }
 
+
+/* =================================
+   FAQ SECTION
+================================= */
+
+.faq-section {
+    padding: 100px 0;
+    background-color: var(--white);
+}
+
+
+/* Accordion container */
+
+.faq-accordion {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+
+/* Accordion items */
+
+.faq-accordion .accordion-item {
+    margin-bottom: 15px;
+    border: 1px solid rgba(23, 105, 170, 0.12);
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #F8FAFC;
+}
+
+
+/* Question button */
+
+.faq-accordion .accordion-button {
+    padding: 22px 25px;
+    background-color: #F8FAFC;
+    color: var(--navy);
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: none;
+}
+
+
+/* Expanded question */
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    background-color: var(--blue-light);
+    color: var(--blue-primary);
+}
+
+
+/* Accordion arrow */
+
+.faq-accordion .accordion-button::after {
+    filter: none;
+}
+
+
+/* Answer */
+
+.faq-accordion .accordion-body {
+    padding: 20px 25px;
+    color: var(--text-main);
+    font-size: 14px;
+    line-height: 1.8;
+    background-color: var(--white);
+}
+
+
+/* Contact prompt */
+
+.faq-contact {
+    margin-top: 65px;
+}
+
+.faq-contact h3 {
+    color: var(--navy);
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.faq-contact p {
+    color: var(--text-main);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .faq-section {
+        padding: 55px 0;
+    }
+
+    .faq-accordion .accordion-button {
+        padding: 18px;
+        font-size: 14px;
+    }
+
+    .faq-accordion .accordion-body {
+        padding: 18px;
+        font-size: 13px;
+    }
+
+    .faq-contact {
+        margin-top: 45px;
+    }
+
+}

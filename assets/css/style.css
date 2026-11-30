@@ -674,3 +674,213 @@ body {
 
 }
 
+
+
+/* =================================
+   PROGRAM SECTION
+================================= */
+
+.program-section {
+    padding: 100px 0;
+    background-color: var(--white);
+}
+
+
+/* Program day selectors */
+
+.program-days {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+}
+
+.program-day {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    min-width: 150px;
+    padding: 15px 25px;
+    background-color: var(--blue-light);
+    border: 1px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.program-day span {
+    color: var(--blue-primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.program-day strong {
+    color: var(--navy);
+    font-size: 15px;
+}
+
+.program-day:hover,
+.program-day.active {
+    background-color: var(--navy);
+}
+
+.program-day:hover span,
+.program-day.active span {
+    color: var(--blue-accent);
+}
+
+.program-day:hover strong,
+.program-day.active strong {
+    color: var(--white);
+}
+
+
+/* Schedule container */
+
+.schedule-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+/* Individual schedule item */
+
+.schedule-item {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 30px;
+    padding: 30px;
+    margin-bottom: 18px;
+    background-color: #F8FAFC;
+    border-left: 4px solid var(--blue-primary);
+    border-radius: 10px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.schedule-item:hover {
+    transform: translateX(5px);
+    box-shadow: 0 8px 25px rgba(7, 27, 51, 0.07);
+}
+
+
+/* Time */
+
+.schedule-time {
+    color: var(--navy);
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.schedule-time span {
+    display: block;
+    margin-top: 5px;
+    color: var(--text-main);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+
+/* Session content */
+
+.schedule-content h3 {
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 700;
+    margin: 8px 0 10px;
+}
+
+.schedule-content p {
+    color: var(--text-main);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.session-type {
+    color: var(--blue-primary);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.session-location,
+.session-speaker {
+    display: inline-block;
+    color: var(--text-main);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+
+/* Highlighted keynote session */
+
+.keynote-session {
+    background-color: var(--blue-light);
+    border-left-color: var(--blue-accent);
+}
+
+
+/* Program footer */
+
+.program-footer {
+    margin-top: 40px;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .program-section {
+        padding: 75px 0;
+    }
+
+    .schedule-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 22px;
+    }
+
+    .schedule-time {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        font-size: 15px;
+    }
+
+    .schedule-time span {
+        display: inline;
+        margin-top: 0;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .program-section {
+        padding: 55px 0;
+    }
+
+    .program-days {
+        gap: 8px;
+    }
+
+    .program-day {
+        min-width: 100px;
+        padding: 12px;
+    }
+
+    .program-day strong {
+        font-size: 13px;
+    }
+
+    .schedule-content h3 {
+        font-size: 17px;
+    }
+
+}
+

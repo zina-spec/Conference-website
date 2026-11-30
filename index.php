@@ -357,6 +357,203 @@
 </section>
 
 
+<!-- ========== PROGRAM SECTION ========== -->
+
+<section class="program-section" id="program">
+
+    <div class="container">
+
+        <!-- Section heading -->
+        <div class="section-heading text-center">
+
+            <span class="section-label">
+                EVENT SCHEDULE
+            </span>
+
+            <h2>
+                Conference <span>Program</span>
+            </h2>
+
+            <p>
+                Explore the sessions, presentations and discussions
+                planned throughout our scientific conference.
+            </p>
+
+        </div>
+
+
+        <!-- Program day selectors -->
+        <div class="program-days">
+
+            <button class="program-day active">
+                <span>DAY 01</span>
+                <strong>December 15</strong>
+            </button>
+
+            <button class="program-day">
+                <span>DAY 02</span>
+                <strong>December 16</strong>
+            </button>
+
+            <button class="program-day">
+                <span>DAY 03</span>
+                <strong>December 17</strong>
+            </button>
+
+        </div>
+
+
+        <!-- Day 1 schedule -->
+        <div class="schedule-list">
+
+            <!-- Session 1 -->
+            <div class="schedule-item">
+
+                <div class="schedule-time">
+                    09:00 AM
+                    <span>09:30 AM</span>
+                </div>
+
+                <div class="schedule-content">
+                    <span class="session-type">OPENING</span>
+
+                    <h3>Registration & Welcome Coffee</h3>
+
+                    <p>
+                        Participant registration, networking
+                        and welcome refreshments.
+                    </p>
+
+                    <span class="session-location">
+                        Main Conference Hall
+                    </span>
+                </div>
+
+            </div>
+
+
+            <!-- Session 2 -->
+            <div class="schedule-item keynote-session">
+
+                <div class="schedule-time">
+                    09:30 AM
+                    <span>10:30 AM</span>
+                </div>
+
+                <div class="schedule-content">
+                    <span class="session-type">KEYNOTE SESSION</span>
+
+                    <h3>The Future of Scientific Innovation</h3>
+
+                    <p>
+                        An opening keynote exploring emerging
+                        scientific discoveries and future challenges.
+                    </p>
+
+                    <span class="session-speaker">
+                        Dr. Sarah Johnson
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- Session 3 -->
+            <div class="schedule-item">
+
+                <div class="schedule-time">
+                    10:30 AM
+                    <span>12:00 PM</span>
+                </div>
+
+                <div class="schedule-content">
+                    <span class="session-type">RESEARCH SESSION</span>
+
+                    <h3>Research Presentations</h3>
+
+                    <p>
+                        Researchers present their latest findings
+                        and discuss their scientific contributions.
+                    </p>
+
+                    <span class="session-location">
+                        Conference Room A
+                    </span>
+                </div>
+
+            </div>
+
+
+            <!-- Session 4 -->
+            <div class="schedule-item">
+
+                <div class="schedule-time">
+                    12:00 PM
+                    <span>01:00 PM</span>
+                </div>
+
+                <div class="schedule-content">
+                    <span class="session-type">BREAK</span>
+
+                    <h3>Lunch & Networking</h3>
+
+                    <p>
+                        An opportunity to connect with researchers
+                        and other conference participants.
+                    </p>
+
+                    <span class="session-location">
+                        Conference Lounge
+                    </span>
+                </div>
+
+            </div>
+
+
+            <!-- Session 5 -->
+            <div class="schedule-item">
+
+                <div class="schedule-time">
+                    01:00 PM
+                    <span>03:00 PM</span>
+                </div>
+
+                <div class="schedule-content">
+                    <span class="session-type">WORKSHOP</span>
+
+                    <h3>Emerging Technologies & Applications</h3>
+
+                    <p>
+                        An interactive workshop exploring new
+                        technologies and practical applications.
+                    </p>
+
+                    <span class="session-location">
+                        Conference Room B
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Download program button -->
+        <div class="text-center program-footer">
+
+            <a href="#" class="btn btn-primary">
+                Download Full Program
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
 <!-- ========== SPEAKERS SECTION ========== -->
 
 <section class="speakers-section" id="speakers">

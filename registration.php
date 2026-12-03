@@ -22,7 +22,8 @@
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="index.php">
-                SciConnect<span>.</span>
+                <span class="brand-icon"></></span>
+                CampusLab<span></span>
             </a>
 
             <a href="index.php" class="btn btn-outline-primary">
@@ -311,7 +312,7 @@
         <div class="container">
 
             <p>
-                © <?php echo date("Y"); ?> SciConnect.
+                © <?php echo date("Y"); ?> CampusLab.
                 All rights reserved.
             </p>
 

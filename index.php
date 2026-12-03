@@ -28,8 +28,8 @@
 
             <!-- Logo / Brand -->
             <a class="navbar-brand" href="#home">
-                <span class="brand-icon">S</span>
-                Sci<span class="brand-highlight">Connect</span>
+                <span class="brand-icon">&lt;/&gt;</></span>
+                Campus<span class="brand-highlight">Lab</span>
             </a>
 
             <!-- Mobile menu button -->
@@ -79,15 +79,15 @@
                             Venue
                         </a>
                     </li>
-
+                    <a href="registration.php">
                     <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
-                        <a href="registration.php" class="btn btn-primary-custom">
+                        
                             <button class="btn btn-register"
                                 data-action="register">
                             Register Now
-                        </button></a>
+                        </button>
                     </li>
-
+                    </a>
                 </ul>
 
             </div>
@@ -106,9 +106,7 @@
                 <!-- Hero text -->
                 <div class="col-lg-6 hero-content">
 
-                    <span class="hero-label">
-                        INTERNATIONAL SCIENTIFIC CONFERENCE
-                    </span>
+                    
 
                     <h1>
                         Exploring the Future Through
@@ -1268,7 +1266,7 @@
                         <span class="contact-icon">✉</span>
                         <div>
                             <h5>Email</h5>
-                            <p>info@sciconnect.com</p>
+                            <p>info@campuslab.com</p>
                         </div>
                     </div>
 
@@ -1383,7 +1381,7 @@
             <!-- Branding -->
             <div class="col-lg-4 col-md-6">
                 <a href="#home" class="footer-brand">
-                    SciConnect<span>.</span>
+                    CampusLab<span>.</span>
                 </a>
 
                 <p class="footer-description">
@@ -1435,7 +1433,7 @@
 
         <div class="footer-bottom">
             <p>
-                © <?php echo date("Y"); ?> SciConnect.
+                © <?php echo date("Y"); ?> CampusLab.
                 All rights reserved.
             </p>
 

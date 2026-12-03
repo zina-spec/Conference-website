@@ -22,7 +22,7 @@
         <div class="container">
 
             <a class="navbar-brand fw-bold" href="index.php">
-                <span class="brand-icon"></></span>
+                <span class="brand-icon">&lt;/&gt;</span>
                 CampusLab<span></span>
             </a>
 

@@ -206,10 +206,6 @@
                          alt="Researchers collaborating at a scientific conference"
                          class="about-image">
 
-                    <div class="about-image-tag">
-                        Research. Innovation. Collaboration.
-                    </div>
-
                 </div>
 
             </div>
@@ -734,10 +730,6 @@
                     <!-- Address -->
                     <div class="venue-detail">
 
-                        <div class="venue-icon">
-                            <i class="bi bi-geo-alt"></i>
-                        </div>
-
                         <div>
                             <h4>Address</h4>
                             <p>
@@ -752,10 +744,6 @@
                     <!-- Facilities -->
                     <div class="venue-detail">
 
-                        <div class="venue-icon">
-                            <i class="bi bi-building"></i>
-                        </div>
-
                         <div>
                             <h4>Facilities</h4>
                             <p>
@@ -769,10 +757,6 @@
 
                     <!-- Accessibility -->
                     <div class="venue-detail">
-
-                        <div class="venue-icon">
-                            <i class="bi bi-car-front"></i>
-                        </div>
 
                         <div>
                             <h4>Accessibility</h4>

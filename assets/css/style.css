@@ -939,18 +939,6 @@ body {
     margin-bottom: 22px;
 }
 
-.venue-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-    width: 42px;
-    height: 42px;
-    border-radius: var(--r-sm);
-    background-color: var(--blue-light);
-    color: var(--blue-primary);
-    font-size: 18px;
-}
 
 .venue-detail h4 {
     margin-bottom: 4px;

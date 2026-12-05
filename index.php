@@ -129,7 +129,7 @@
 
                         <div class="event-detail">
                             <span class="event-icon">&#128205;</span>
-                            <span>University Conference Center</span>
+                            <span>MISC Laboratory , University of Constantine2</span>
                         </div>
 
                     </div>

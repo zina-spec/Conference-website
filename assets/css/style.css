@@ -234,7 +234,7 @@ body {
     gap: 10px;
     font-family: var(--font-body);
     font-stretch: 120%;
-    font-size: 19px;
+    font-size: bold 20px;
     font-weight: 800;
     letter-spacing: 0.02em;
     text-transform: uppercase;
@@ -252,10 +252,9 @@ body {
     width: 36px;
     height: 36px;
     border-radius: 9px;
-    background-color: var(--navy);
     color: var(--blue-accent);
     font-family: var(--font-label);
-    font-size: 14px;
+    font-size: bold 14px;
     font-weight: 600;
     letter-spacing: -0.02em;
     text-transform: none;
@@ -1812,4 +1811,35 @@ body {
     .registration-card {
         padding: 22px;
     }
+}
+
+
+
+#comingSoonModal .modal-content {
+    border: 0;
+    border-radius: var(--r-lg);
+    box-shadow: 0 30px 60px -20px rgba(14, 31, 47, 0.35);
+}
+
+#comingSoonModal .modal-header,
+#comingSoonModal .modal-footer {
+    border: 0;
+    padding: 24px 28px 0;
+}
+
+#comingSoonModal .modal-footer {
+    padding: 0 28px 24px;
+}
+
+#comingSoonModal .modal-body {
+    padding: 12px 28px 24px;
+    color: var(--text-main);
+}
+
+#comingSoonModal .modal-title {
+    font-family: var(--font-body);
+    font-stretch: 112%;
+    font-weight: 750;
+    font-size: 1.25rem;
+    color: var(--navy);
 }

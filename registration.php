@@ -21,9 +21,9 @@
     <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="index.php">
-                <span class="brand-icon">&lt;/&gt;</span>
-                CampusLab<span></span>
+            <a class="navbar-brand" href="index.php">
+                <span class="brand-icon">&lt;/&gt;</></span>
+                Campus<span class="brand-highlight">Lab</span>
             </a>
 
             <a href="index.php" class="btn btn-outline-primary">
@@ -324,6 +324,9 @@
 
     <!-- Local Bootstrap JS -->
     <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Costum js-->
+    <script src="assets/js/script.js"></script>
 
 </body>
 </html>

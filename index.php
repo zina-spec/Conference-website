@@ -1266,7 +1266,7 @@
                         <span class="contact-icon">⌖</span>
                         <div>
                             <h5>Location</h5>
-                            <p>University Campus, City, Country</p>
+                            <p>MISC Laboratory , University of Constantine2 , Algeria</p>
                         </div>
                     </div>
 

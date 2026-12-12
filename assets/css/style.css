@@ -234,7 +234,7 @@ body {
     gap: 10px;
     font-family: var(--font-body);
     font-stretch: 120%;
-    font-size: bold 20px;
+    font-size: 19px;
     font-weight: 800;
     letter-spacing: 0.02em;
     text-transform: uppercase;
@@ -254,7 +254,7 @@ body {
     border-radius: 9px;
     color: var(--blue-accent);
     font-family: var(--font-label);
-    font-size: bold 14px;
+    font-size: bold 20px;
     font-weight: 600;
     letter-spacing: -0.02em;
     text-transform: none;
@@ -912,7 +912,7 @@ body {
 }
 
 .venue-info {
-    height: 70%;
+    height: 100%;
     padding: 36px;
     background-color: var(--white);
     border: 1px solid var(--hairline);
@@ -938,6 +938,18 @@ body {
     margin-bottom: 22px;
 }
 
+.venue-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: var(--r-sm);
+    background-color: var(--blue-light);
+    color: var(--blue-primary);
+    font-size: 18px;
+}
 
 .venue-detail h4 {
     margin-bottom: 4px;
@@ -956,7 +968,7 @@ body {
 }
 
 .venue-map-wrapper {
-    height: 70%;
+    height: 100%;
     min-height: 420px;
     overflow: hidden;
     background-color: var(--white);
@@ -1422,7 +1434,7 @@ body {
 
 /* Labels */
 .registration-card .form-label,
-.contact-form-wrapper {
+.contact-form-wrapper .form-label {
     display: block;
     margin-bottom: 8px;
     font-size: 13px;
@@ -1776,7 +1788,6 @@ body {
     }
 
     .venue-info {
-        height: fit-content;
         padding: 26px;
     }
 
@@ -1814,6 +1825,9 @@ body {
 }
 
 
+/* =================================
+   17. "COMING SOON" POPUP (built by script.js)
+================================= */
 
 #comingSoonModal .modal-content {
     border: 0;
@@ -1842,4 +1856,127 @@ body {
     font-weight: 750;
     font-size: 1.25rem;
     color: var(--navy);
+}
+
+
+/* =================================
+   18. SESSION PICKER (registration page)
+   Checkbox cards replacing the multi-select list
+================================= */
+
+.session-picker {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.session-options {
+    display: grid;
+    gap: 10px;
+}
+
+.session-option {
+    position: relative;
+}
+
+/* The real checkbox covers the whole card: big tap target,
+   native keyboard + screen-reader behavior. */
+.session-check {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.session-option label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 60px;
+    margin: 0;
+    padding: 14px 18px;
+    background-color: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: var(--navy);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.session-option:hover label {
+    border-color: var(--blue-primary);
+}
+
+.session-check:focus-visible + label {
+    outline: 2px solid var(--blue-primary);
+    outline-offset: 2px;
+}
+
+/* Square marker with a gold check, like the logo's navy + gold */
+.session-check-box {
+    position: relative;
+    flex-shrink: 0;
+    width: 22px;
+    height: 22px;
+    background-color: var(--white);
+    border: 1.5px solid rgba(54, 74, 117, 0.45);
+    border-radius: 6px;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.session-check-box::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 2px;
+    width: 6px;
+    height: 11px;
+    border: solid var(--blue-accent);
+    border-width: 0 2.5px 2.5px 0;
+    transform: rotate(45deg) scale(0);
+    transition: transform 0.15s ease;
+}
+
+.session-check:checked + label {
+    background-color: var(--cream);
+    border-color: var(--navy);
+}
+
+.session-check:checked + label .session-check-box {
+    background-color: var(--navy);
+    border-color: var(--navy);
+}
+
+.session-check:checked + label .session-check-box::after {
+    transform: rotate(45deg) scale(1);
+}
+
+.session-count {
+    margin: 12px 0 0;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.session-error {
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #DC3545;
+}
+
+.session-picker.is-invalid .session-option label {
+    border-color: #DC3545;
+}
+
+.session-count[hidden],
+.session-error[hidden] {
+    display: none;
 }

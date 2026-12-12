@@ -331,6 +331,57 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
             });
         }
+        document.addEventListener("DOMContentLoaded", () => {
+
+    const boxes = document.querySelectorAll(".session-check");
+    if (!boxes.length) return;
+
+    const picker  = document.getElementById("sessions");
+    const counter = document.getElementById("sessionCount");
+    const errorEl = document.getElementById("sessionsError");
+    const form    = boxes[0].closest("form");
+
+    const MESSAGE = "Please select at least one session.";
+
+    const selectedCount = () =>
+        [...boxes].filter(box => box.checked).length;
+
+    function update() {
+        const n = selectedCount();
+
+        if (counter) {
+            counter.hidden = false;
+            counter.textContent =
+                n === 0 ? "No session selected yet"
+                        : n + (n === 1 ? " session selected" : " sessions selected");
+        }
+
+        // Once something is chosen, clear the error
+        if (n > 0 && errorEl) {
+            errorEl.hidden = true;
+            picker.classList.remove("is-invalid");
+        }
+    }
+
+    boxes.forEach(box => box.addEventListener("change", update));
+    update();
+
+    // Runs first (capture) so it also blocks any other submit handler
+    form.addEventListener("submit", event => {
+        if (selectedCount() > 0) return;
+
+        event.preventDefault();
+        event.stopImmediatePropagation();
+
+        errorEl.textContent = MESSAGE;
+        errorEl.hidden = false;
+        picker.classList.add("is-invalid");
+
+        picker.scrollIntoView({ behavior: "smooth", block: "center" });
+        boxes[0].focus({ preventScroll: true });
+    }, true);
+
+});
 
 
         /* Register button → validate, then show the popup */

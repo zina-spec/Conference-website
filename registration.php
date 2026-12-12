@@ -349,61 +349,114 @@ function escapeHtml($value)
 
 
                         <!-- SESSION SELECTION -->
-                        <div class="col-12">
+                        <!-- SESSION SELECTION -->
+<div class="col-12">
 
-                            <label for="sessions" class="form-label">
-                                Desired Sessions <span>*</span>
-                            </label>
+    <fieldset class="session-picker <?= isset($formErrors['sessions']) ? 'is-invalid' : '' ?>"
+              id="sessions">
 
-                            <p class="field-description">
-                                Select the sessions you would like to attend.
-                                You can select more than one.
-                            </p>
+        <legend class="form-label">
+            Desired Sessions <span>*</span>
+        </legend>
 
-                            <select class="form-select <?= isset($formErrors['sessions']) ? 'is-invalid' : '' ?>"
-                                    id="sessions"
-                                    name="sessions[]"
-                                    multiple
-                                    size="5"
-                                    required>
+        <p class="field-description">
+            Tap the sessions you would like to attend.
+            You can select more than one.
+        </p>
 
-                                <option value="keynote"
-                                    <?= in_array('keynote', $oldSessions, true) ? 'selected' : '' ?>>
-                                    Keynote: The Future of Scientific Innovation
-                                </option>
+        <div class="session-options">
 
-                                <option value="research"
-                                    <?= in_array('research', $oldSessions, true) ? 'selected' : '' ?>>
-                                    Research Presentations
-                                </option>
+            <div class="session-option">
+                <input type="checkbox"
+                       class="session-check"
+                       id="session-keynote"
+                       name="sessions[]"
+                       value="keynote"
+                       <?= in_array('keynote', $oldSessions, true) ? 'checked' : '' ?>>
+                <label for="session-keynote">
+                    <span class="session-check-box" aria-hidden="true"></span>
+                    <span class="session-option-text">
+                        Keynote: The Future of Scientific Innovation
+                    </span>
+                </label>
+            </div>
 
-                                <option value="workshop"
-                                    <?= in_array('workshop', $oldSessions, true) ? 'selected' : '' ?>>
-                                    Workshop: Emerging Technologies & Applications
-                                </option>
+            <div class="session-option">
+                <input type="checkbox"
+                       class="session-check"
+                       id="session-research"
+                       name="sessions[]"
+                       value="research"
+                       <?= in_array('research', $oldSessions, true) ? 'checked' : '' ?>>
+                <label for="session-research">
+                    <span class="session-check-box" aria-hidden="true"></span>
+                    <span class="session-option-text">
+                        Research Presentations
+                    </span>
+                </label>
+            </div>
 
-                                <option value="networking"
-                                    <?= in_array('networking', $oldSessions, true) ? 'selected' : '' ?>>
-                                    Lunch & Networking
-                                </option>
+            <div class="session-option">
+                <input type="checkbox"
+                       class="session-check"
+                       id="session-workshop"
+                       name="sessions[]"
+                       value="workshop"
+                       <?= in_array('workshop', $oldSessions, true) ? 'checked' : '' ?>>
+                <label for="session-workshop">
+                    <span class="session-check-box" aria-hidden="true"></span>
+                    <span class="session-option-text">
+                        Workshop: Emerging Technologies & Applications
+                    </span>
+                </label>
+            </div>
 
-                                <option value="closing"
-                                    <?= in_array('closing', $oldSessions, true) ? 'selected' : '' ?>>
-                                    Closing Session
-                                </option>
+            <div class="session-option">
+                <input type="checkbox"
+                       class="session-check"
+                       id="session-networking"
+                       name="sessions[]"
+                       value="networking"
+                       <?= in_array('networking', $oldSessions, true) ? 'checked' : '' ?>>
+                <label for="session-networking">
+                    <span class="session-check-box" aria-hidden="true"></span>
+                    <span class="session-option-text">
+                        Lunch & Networking
+                    </span>
+                </label>
+            </div>
 
-                            </select>
+            <div class="session-option">
+                <input type="checkbox"
+                       class="session-check"
+                       id="session-closing"
+                       name="sessions[]"
+                       value="closing"
+                       <?= in_array('closing', $oldSessions, true) ? 'checked' : '' ?>>
+                <label for="session-closing">
+                    <span class="session-check-box" aria-hidden="true"></span>
+                    <span class="session-option-text">
+                        Closing Session
+                    </span>
+                </label>
+            </div>
 
-                            <div class="invalid-feedback">
-                                <?= escapeHtml($formErrors['sessions'] ?? '') ?>
-                            </div>
+        </div>
 
-                            <small>
-                                Hold Ctrl (Windows) or Command (Mac) to select
-                                multiple sessions.
-                            </small>
+        <!-- Filled in by session-picker.js -->
+        <p class="session-count" id="sessionCount" aria-live="polite" hidden></p>
 
-                        </div>
+        <!-- Server error (or the instant one from session-picker.js) -->
+        <div class="session-error"
+             id="sessionsError"
+             role="alert"
+             <?= isset($formErrors['sessions']) ? '' : 'hidden' ?>>
+            <?= escapeHtml($formErrors['sessions'] ?? '') ?>
+        </div>
+
+    </fieldset>
+
+</div>
 
                     </div>
 

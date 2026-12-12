@@ -1422,7 +1422,7 @@ body {
 
 /* Labels */
 .registration-card .form-label,
-.contact-form-wrapper .form-label {
+.contact-form-wrapper {
     display: block;
     margin-bottom: 8px;
     font-size: 13px;

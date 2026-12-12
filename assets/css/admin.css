@@ -1,0 +1,641 @@
+/* =====================================================
+   CAMPUSLAB — ADMIN STYLESHEET
+   Loaded only by the admin pages (login, dashboard,
+   registrations, registration details), AFTER Bootstrap.
+   It restyles the existing Bootstrap markup — no HTML
+   structure or classes were changed.
+
+   Same brand system as the public site (style.css):
+   navy + gold, Archivo (expanded for headings) and
+   Chakra Petch for small spaced labels.
+   Keep the tokens below in sync with style.css.
+===================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Chakra+Petch:wght@400;500;600&display=swap");
+
+
+/* =================================
+   1. DESIGN TOKENS
+================================= */
+
+:root {
+    /* Brand palette (same as the public site) */
+    --navy: #0E1F2F;
+    --blue-primary: #364A75;
+    --blue-accent: #D1B17C;
+    --blue-light: #F8E6D2;
+    --text-main: #4A5568;
+    --cream: #FDF7EF;
+    --line: #E3D3BA;
+    --text-on-dark: #D9CBB5;
+    --hairline: rgba(14, 31, 47, 0.10);
+
+    /* Status colors: muted so they sit inside the palette.
+       Pending uses the brand gold. */
+    --ok: #2E7D5B;
+    --ok-dark: #256A4C;
+    --ok-bg: #EDF6F1;
+    --bad: #B4413A;
+    --bad-dark: #9A3530;
+    --bad-bg: #FAEEED;
+    --warn-text: #8A6420;
+
+    --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --font-label: "Chakra Petch", "Archivo", Arial, sans-serif;
+
+    --r-sm: 10px;
+    --r-md: 14px;
+    --r-lg: 20px;
+
+    --nav-h: 72px;
+
+    --glow: radial-gradient(70% 90% at 0% 0%,
+            rgba(209, 177, 124, 0.16), transparent 60%);
+}
+
+
+/* =================================
+   2. BASE
+================================= */
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--text-main);
+    background-color: var(--cream);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body.bg-light {
+    background-color: var(--cream) !important; /* beats .bg-light */
+}
+
+:focus-visible {
+    outline: 2px solid var(--blue-primary);
+    outline-offset: 3px;
+}
+
+.navbar :focus-visible {
+    outline-color: var(--blue-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* Links */
+a:not(.btn):not(.navbar-brand) {
+    color: var(--blue-primary);
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+a:not(.btn):not(.navbar-brand):hover {
+    color: var(--navy);
+}
+
+/* Muted + semantic text */
+.text-muted   { color: var(--text-main) !important; }
+.text-success { color: var(--ok) !important; }
+.text-warning { color: var(--warn-text) !important; }
+.text-danger  { color: var(--bad) !important; }
+
+
+/* =================================
+   3. TYPOGRAPHY
+================================= */
+
+/* Page titles — expanded, heavy: the wordmark's voice */
+h1.fw-bold {
+    font-family: var(--font-body);
+    font-stretch: 120%;
+    font-weight: 800 !important;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    letter-spacing: -0.01em;
+    line-height: 1.12;
+    color: var(--navy);
+    margin-bottom: 8px;
+}
+
+/* Card titles */
+h4.fw-bold,
+h5 {
+    font-family: var(--font-body);
+    font-weight: 700 !important;
+    font-size: 1.125rem;
+    line-height: 1.3;
+    color: var(--navy);
+}
+
+
+/* =================================
+   4. NAVBAR
+================================= */
+
+.navbar.bg-dark {
+    min-height: var(--nav-h);
+    padding: 12px 0;
+    background-color: var(--navy) !important;
+    background-image: var(--glow);
+    border-bottom: 1px solid rgba(209, 177, 124, 0.18);
+}
+
+.navbar > .container {
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-family: var(--font-body);
+    font-stretch: 120%;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--blue-light) !important;
+}
+
+/* Logo mark, same </> tile as the public site */
+.navbar-brand::before {
+    content: "</>";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(209, 177, 124, 0.4);
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--blue-accent);
+    font-family: var(--font-label);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+.navbar .text-white {
+    color: var(--text-on-dark) !important;
+    font-size: 14px;
+}
+
+
+/* =================================
+   5. BUTTONS
+================================= */
+
+.btn {
+    padding: 12px 24px;
+    border-radius: var(--r-sm);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    transition: background-color 0.25s ease, border-color 0.25s ease,
+                color 0.25s ease;
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+.btn:focus,
+.btn:focus-visible {
+    box-shadow: 0 0 0 3px rgba(209, 177, 124, 0.45);
+}
+
+/* Primary: navy */
+.btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--navy);
+    --bs-btn-border-color: var(--navy);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--blue-primary);
+    --bs-btn-hover-border-color: var(--blue-primary);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--blue-primary);
+    --bs-btn-active-border-color: var(--blue-primary);
+    --bs-btn-focus-shadow-rgb: 209, 177, 124;
+
+    background-color: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: var(--blue-primary);
+    border-color: var(--blue-primary);
+    color: #fff;
+}
+
+/* Outline: navy */
+.btn-outline-primary,
+.btn-outline-secondary {
+    --bs-btn-color: var(--navy);
+    --bs-btn-border-color: var(--navy);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--navy);
+    --bs-btn-hover-border-color: var(--navy);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--navy);
+    --bs-btn-active-border-color: var(--navy);
+    --bs-btn-focus-shadow-rgb: 209, 177, 124;
+
+    background-color: transparent;
+    border-color: var(--navy);
+    color: var(--navy);
+}
+
+.btn-outline-primary:hover,
+.btn-outline-secondary:hover {
+    background-color: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+}
+
+/* Outline on the dark navbar */
+.btn-outline-light {
+    --bs-btn-color: var(--blue-light);
+    --bs-btn-border-color: rgba(248, 230, 210, 0.45);
+    --bs-btn-hover-color: var(--navy);
+    --bs-btn-hover-bg: var(--blue-light);
+    --bs-btn-hover-border-color: var(--blue-light);
+    --bs-btn-active-color: var(--navy);
+    --bs-btn-active-bg: var(--blue-light);
+    --bs-btn-active-border-color: var(--blue-light);
+
+    background-color: transparent;
+    border-color: rgba(248, 230, 210, 0.45);
+    color: var(--blue-light);
+}
+
+.btn-outline-light:hover {
+    background-color: var(--blue-light);
+    border-color: var(--blue-light);
+    color: var(--navy);
+}
+
+/* Decision buttons (confirm / reject) */
+.btn-success {
+    --bs-btn-bg: var(--ok);
+    --bs-btn-border-color: var(--ok);
+    --bs-btn-hover-bg: var(--ok-dark);
+    --bs-btn-hover-border-color: var(--ok-dark);
+    --bs-btn-active-bg: var(--ok-dark);
+    --bs-btn-active-border-color: var(--ok-dark);
+
+    background-color: var(--ok);
+    border-color: var(--ok);
+    color: #fff;
+}
+
+.btn-success:hover {
+    background-color: var(--ok-dark);
+    border-color: var(--ok-dark);
+    color: #fff;
+}
+
+.btn-danger {
+    --bs-btn-bg: var(--bad);
+    --bs-btn-border-color: var(--bad);
+    --bs-btn-hover-bg: var(--bad-dark);
+    --bs-btn-hover-border-color: var(--bad-dark);
+    --bs-btn-active-bg: var(--bad-dark);
+    --bs-btn-active-border-color: var(--bad-dark);
+
+    background-color: var(--bad);
+    border-color: var(--bad);
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: var(--bad-dark);
+    border-color: var(--bad-dark);
+    color: #fff;
+}
+
+
+/* =================================
+   6. CARDS
+================================= */
+
+.card.border-0 {
+    background-color: #fff;
+    border: 1px solid var(--hairline) !important;
+    border-radius: var(--r-md);
+}
+
+.card.shadow-sm {
+    box-shadow: none !important;
+}
+
+/* Statistic cards: label + big number */
+.card-body > p.text-muted.mb-2 {
+    margin-bottom: 14px !important;
+    font-family: var(--font-label);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    line-height: 1.4;
+    color: var(--blue-primary) !important;
+}
+
+.card-body > h2.fw-bold {
+    margin: 0;
+    font-family: var(--font-body);
+    font-stretch: 112%;
+    font-size: 2.5rem;
+    font-weight: 800 !important;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    color: var(--navy);
+}
+
+.card-body > h2.fw-bold.text-success { color: var(--ok); }
+.card-body > h2.fw-bold.text-warning { color: var(--warn-text); }
+.card-body > h2.fw-bold.text-danger  { color: var(--bad); }
+
+
+/* =================================
+   7. CAPACITY BAR
+================================= */
+
+.progress {
+    background-color: var(--blue-light);
+    border-radius: 999px;
+}
+
+.progress-bar.bg-primary {
+    background-color: var(--navy) !important;
+    border-radius: 999px;
+}
+
+
+/* =================================
+   8. FORMS
+================================= */
+
+.form-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.form-control,
+.form-select {
+    padding: 12px 14px;
+    background-color: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--r-sm);
+    font-size: 15px;
+    color: var(--navy);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-select {
+    padding-right: 2.25rem; /* room for the arrow */
+}
+
+.form-control::placeholder {
+    color: rgba(74, 85, 104, 0.65);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--blue-primary);
+    box-shadow: 0 0 0 3px rgba(54, 74, 117, 0.14);
+    outline: none;
+}
+
+
+/* =================================
+   9. LOGIN PAGE
+   (the only admin page whose <body> has no class)
+================================= */
+
+body:not(.bg-light) {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+
+body:not(.bg-light) > .container {
+    width: 100%;
+    margin-top: 0 !important;
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+h2.text-center {
+    margin-bottom: 28px !important;
+    font-family: var(--font-body);
+    font-stretch: 120%;
+    font-size: clamp(1.5rem, 3vw, 1.9rem);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    line-height: 1.15;
+    color: var(--navy);
+}
+
+/* Logo mark above the title */
+h2.text-center::before {
+    content: "</>";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 20px;
+    border-radius: var(--r-md);
+    background-color: var(--navy);
+    color: var(--blue-accent);
+    font-family: var(--font-label);
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+}
+
+/* The login form becomes the card */
+form[action="auth.php"] {
+    padding: 36px;
+    background-color: #fff;
+    border: 1px solid var(--hairline);
+    border-radius: var(--r-lg);
+    box-shadow: 0 24px 48px -28px rgba(14, 31, 47, 0.22);
+}
+
+form[action="auth.php"] .btn.w-100 {
+    height: 48px;
+    margin-top: 8px;
+    padding-top: 0;
+    padding-bottom: 0;
+    font-size: 15px;
+}
+
+
+/* =================================
+   10. TABLE
+================================= */
+
+.table {
+    --bs-table-bg: transparent;
+    --bs-table-color: var(--text-main);
+    --bs-table-border-color: var(--hairline);
+    --bs-table-hover-bg: rgba(209, 177, 124, 0.12);
+    --bs-table-hover-color: var(--navy);
+
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.table thead th {
+    padding: 14px 12px;
+    background-color: var(--cream);
+    border-bottom: 1px solid var(--line);
+    font-family: var(--font-label);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    color: var(--blue-primary);
+}
+
+.table tbody td {
+    padding: 16px 12px;
+    border-color: var(--hairline);
+}
+
+/* Reference column (CL-000001) */
+.table tbody td:first-child {
+    font-family: var(--font-label);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    color: var(--navy);
+}
+
+
+/* =================================
+   11. STATUS BADGES
+================================= */
+
+.badge {
+    padding: 0.5em 0.9em;
+    border-radius: 999px;
+    font-family: var(--font-label);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.badge.bg-warning   { background-color: var(--blue-accent) !important; color: var(--navy) !important; }
+.badge.bg-success   { background-color: var(--ok) !important; color: #fff !important; }
+.badge.bg-danger    { background-color: var(--bad) !important; color: #fff !important; }
+.badge.bg-secondary { background-color: var(--blue-primary) !important; color: #fff !important; }
+
+
+/* =================================
+   12. PARTICIPANT DETAILS
+================================= */
+
+/* Field labels */
+.row.g-4 > [class*="col"] > small.text-muted {
+    display: block;
+    margin-bottom: 4px;
+    font-family: var(--font-label);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--blue-primary) !important;
+}
+
+/* Field values */
+.row.g-4 > [class*="col"] > p {
+    margin-bottom: 0;
+    font-size: 15px;
+    color: var(--navy);
+}
+
+/* Selected sessions */
+.list-group-item {
+    padding: 14px 0;
+    background-color: transparent;
+    border-color: var(--hairline);
+    font-size: 14.5px;
+    color: var(--navy);
+}
+
+
+/* =================================
+   13. ALERTS (status messages)
+================================= */
+
+.alert {
+    padding: 14px 18px;
+    border: 1px solid var(--hairline);
+    border-left-width: 3px;
+    border-radius: var(--r-md);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.alert-success {
+    background-color: var(--ok-bg);
+    border-color: rgba(46, 125, 91, 0.25);
+    border-left-color: var(--ok);
+    color: #1F5C42;
+}
+
+.alert-danger {
+    background-color: var(--bad-bg);
+    border-color: rgba(180, 65, 58, 0.25);
+    border-left-color: var(--bad);
+    color: #8A2F2A;
+}
+
+
+/* =================================
+   14. RESPONSIVE
+================================= */
+
+@media (max-width: 767px) {
+
+    .navbar-brand {
+        font-size: 15px;
+    }
+
+    .container.py-5 {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+
+    /* "Back to registrations" wraps under the title */
+    .container > .d-flex.justify-content-between {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    form[action="auth.php"] {
+        padding: 26px;
+    }
+
+    .card-body > h2.fw-bold {
+        font-size: 2rem;
+    }
+}

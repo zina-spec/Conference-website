@@ -301,6 +301,17 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         }
 
+        registrationForm.addEventListener("submit", function (event) {
+
+    if (!registrationForm.checkValidity()) {
+        event.preventDefault();
+        event.stopPropagation();
+    }
+
+    registrationForm.classList.add("was-validated");
+
+});
+
 
         /* Certificate: check file type and size (max 5 MB) */
         if (certificateInput) {
@@ -329,22 +340,22 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            showComingSoon(
+            /*showComingSoon(
                 "Registration coming soon",
                 "Online registration is not available yet. " +
                 "Your information has not been saved. " +
                 "Please check back for availability updates."
-            );
+            );*/
         }
 
-        const registerBtn = registrationForm.querySelector(".registration-submit button");
+        /*const registerBtn = registrationForm.querySelector(".registration-submit button");
 
         if (registerBtn) registerBtn.addEventListener("click", handleRegistration);
 
         registrationForm.addEventListener("submit", event => {
             event.preventDefault();
             handleRegistration();
-        });
+        });*/
     }
 
 });

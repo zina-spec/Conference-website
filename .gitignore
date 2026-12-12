@@ -3,6 +3,13 @@
 .env.*
 !.env.example
 
+# Local database credentials
+/config/database.php
+
+# Uploaded participant certificates
+/uploads/certificates/*
+!/uploads/certificates/.htaccess
+
 # Uploaded user files
 uploads/*
 !uploads/.gitkeep
@@ -15,6 +22,9 @@ uploads/*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Temporary testing file (keep locally, don't publish)
+/test_connection.php
 
 # VS Code workspace settings
 .vscode/

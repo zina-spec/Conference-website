@@ -733,8 +733,8 @@
                         <div>
                             <h4>Address</h4>
                             <p>
-                                University Campus, City,
-                                Country
+                                MISC Laboratory , University of Constantine2, 
+                                Algeria
                             </p>
                         </div>
 

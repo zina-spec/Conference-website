@@ -215,8 +215,8 @@ Pending and confirmed registrations occupy places. Rejected registrations do not
 
 ## Authors
 
-Add the team members' names here.
+Ahmed Rais Zina and Arfa Sirine.
 
 ## License
 
-Add a license here (for example MIT), or state that the project is for educational purposes only.
+The project is for educational purposes only.
